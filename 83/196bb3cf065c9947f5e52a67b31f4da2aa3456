@@ -1,0 +1,33 @@
+mcp-auth-flow.ts
+  s_03e4de81b86dc9::t_db412004897eb2 414-419,421-423,425,448-451,455,461-468,483-484,492,495-497,511,516-517,525,527-538,540,549
+mcp-oauth-provider.ts
+  s_03e4de81b86dc9::t_3a52001d8c893d 161-164,168,180-183,187-196,208-221,230,253,264-267,269
+mcp-callback-server.ts
+  s_03e4de81b86dc9::t_8c7cf3da644dac 88-94,97,139,202,347-348,350
+__tests__/mcp-auth-flow-client-credentials.test.ts
+  s_fbd612aa4acf01::t_914e547368661c 328,475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "83196bb3cf065c9947f5e52a67b31f4da2aa3456",
+  "prompts": {},
+  "sessions": {
+    "s_03e4de81b86dc9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "04959605-a97b-424e-ae02-6d765a5bf592",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    },
+    "s_fbd612aa4acf01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2304e50e-61a2-44a5-99ff-d2328df17477",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    }
+  }
+}
