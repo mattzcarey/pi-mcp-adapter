@@ -1,0 +1,51 @@
+package-lock.json
+  s_90de8aa6df6bc1::t_514c445aed6afe 12,27-28,2968-2988,3074,3084-3264,4100-4106,4268-4277,4463,4557,4681,4697,5038,5095,5162,5168-5175,5860,5911,6241-6250,6258-6264,6500,6539-6554
+conformance/driver.ts
+  s_404633d8355141::t_00df21d92021f8 1-270
+.github/workflows/ci.yml
+  s_90de8aa6df6bc1::t_1dc7172369dc5b 1-32
+.gitignore
+  s_90de8aa6df6bc1::t_91ca443b7a8130 3
+OAUTH.md
+  s_90de8aa6df6bc1::t_172ead402c4869 326,332-334
+__tests__/elicitation-sdk-integration.test.ts
+  s_90de8aa6df6bc1::t_ff5527a0238f57 85
+__tests__/fixtures/delayed-mcp-server.mjs
+  s_90de8aa6df6bc1::t_2b4bd414530abe 3-4,21,27
+__tests__/fixtures/elicitation-server.mjs
+  s_90de8aa6df6bc1::t_1eea2a4619b6ad 1-2,18,27,34,41,51-57,59,64-69
+conformance/README.md
+  s_90de8aa6df6bc1::t_2069bd7e0c3f77 1-51
+conformance/baseline-client.yml
+  s_90de8aa6df6bc1::t_1d78ec9822dc9b 1-25
+conformance/driver.sh
+  s_90de8aa6df6bc1::t_836036d4ee967a 1-23
+conformance/run.sh
+  s_90de8aa6df6bc1::t_cb75994bc4b074 1-130
+examples/interactive-visualizer/package.json
+  s_90de8aa6df6bc1::t_5587c994a41601 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "2790f5d106c36646bb89415c67280d54916393cf",
+  "prompts": {},
+  "sessions": {
+    "s_404633d8355141": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f93e8-ad28-797b-8636-a6538dbbb43a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    },
+    "s_90de8aa6df6bc1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f93e8-0720-7778-a066-738c64cde4bc",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    }
+  }
+}
