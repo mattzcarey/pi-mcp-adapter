@@ -1,0 +1,95 @@
+__tests__/direct-tools-auto-auth.test.ts
+  s_fbd612aa4acf01::t_d424bdfb01963e 247
+__tests__/elicitation-handler.test.ts
+  s_fbd612aa4acf01::t_36d4a0beec4a60 2
+__tests__/mcp-auth-flow-client-credentials.test.ts
+  s_fbd612aa4acf01::t_0cc88d773a571d 20-21
+__tests__/mcp-oauth-provider.test.ts
+  s_fbd612aa4acf01::t_82b4e86bbd10fd 5
+__tests__/proxy-modes-auto-auth.test.ts
+  s_fbd612aa4acf01::t_398eb3fbcff7e8 38-39,60-61,64,218
+__tests__/sampling-handler.test.ts
+  s_fbd612aa4acf01::t_7c9940fad89746 3
+__tests__/server-manager-http-auth.test.ts
+  s_fbd612aa4acf01::t_2b662c76cd7561 30-31,51,54-55
+__tests__/server-manager-instructions.test.ts
+  s_fbd612aa4acf01::t_b53b8a25093b97 8-9,22-23,26
+__tests__/server-manager-reconnect.test.ts
+  s_fbd612aa4acf01::t_cee7968c27b20d 18-19,40,43-44
+__tests__/server-manager-sampling.test.ts
+  s_fbd612aa4acf01::t_408df2abf97bd4 13-14,26-27,30,152
+__tests__/server-manager-stderr-capture.test.ts
+  s_fbd612aa4acf01::t_361016250efbbd 9-10,21,25,31-34
+__tests__/server-manager-streamable-http.test.ts
+  s_fbd612aa4acf01::t_5269fb6048b189 92-95
+__tests__/session-recovery-integration.test.ts
+  s_fbd612aa4acf01::t_783f276885b04d 132,138,179,185,226,231,236,268,273,278,317,323,368,374,419,424,429
+__tests__/session-recovery.test.ts
+  s_fbd612aa4acf01::t_075ca2e54cd83c 2-3,23,28,33,38,43,48,53,58,68,73,118,143,161,181,201,218,238,254-255,272-273,297,319,330,354
+__tests__/ui-resource-handler.test.ts
+  s_fbd612aa4acf01::t_4b651eab79dee3 4,41,46
+__tests__/ui-server-session-recovery.test.ts
+  s_fbd612aa4acf01::t_c40dc1fdeaefc8 73,78,122,127,167,172,218,223
+__tests__/ui-streaming.test.ts
+  s_fbd612aa4acf01::t_4c0b6167956ae6 201-205,211
+direct-tools.ts
+  s_fbd612aa4acf01::t_a2fe4501deb600 2,459
+elicitation-handler.ts
+  s_fbd612aa4acf01::t_dfa252db01db91 3-5,10-12,30,307,313,316
+examples/interactive-visualizer/package-lock.json
+  s_fbd612aa4acf01::t_d33809b21ca6e2 1-2940
+examples/interactive-visualizer/package.json
+  s_03e4de81b86dc9::t_990b58b347c88d 14,17
+examples/interactive-visualizer/src/server.ts
+  s_03e4de81b86dc9::t_1aa885710f3e51 1-2,28,54,59,62,70,73,185,188-189,193
+mcp-auth-flow.ts
+  s_fbd612aa4acf01::t_cd542274f4e0e1 11-12
+mcp-oauth-provider.test.ts
+  s_fbd612aa4acf01::t_a20815484ad014 25-26
+mcp-oauth-provider.ts
+  s_fbd612aa4acf01::t_ab66017fb03344 8,10-11,13-15,22,163,193-195,212,231,318,334-339
+oauth-handler.ts
+  s_fbd612aa4acf01::t_a6e22287efab51 3
+package-lock.json
+  s_fbd612aa4acf01::t_3ce42f3b13df60 12,14,2949-2978,3008-3028,3034,3070-3083,3837,3861,3878,3937,3962,4015,4035,4049,4093,4107,4117,4127,4137,4246,4256,4280-4281,4288,4298,4308,4325,4379-4380,4397,4438,4482,4507-4508,4524-4525,4574,4609,4619,4644,4697,4722,4764,4777,4790,4803,4813,4862,4878-4879,4886,4896,4938-4939,5006-5007,5013-5014,5093,5103,5113,5126,5136,5178,5228,5238,5251,5264,5328,5354,5464,5478,5495,5509,5603,5668,5717-5718,5725,5752,5771-5772,5800,5820,5837,5856,5912,6019,6061,6080,6122,6132,6354-6355
+package.json
+  s_fbd612aa4acf01::t_ab0259f8f71d41 103,105
+proxy-modes.ts
+  s_fbd612aa4acf01::t_947f5a8299bb27 2,1011
+sampling-handler.ts
+  s_fbd612aa4acf01::t_ddfa35e0f563b0 5-12,26
+server-manager.ts
+  s_fbd612aa4acf01::t_4cc3483e6394a3 2-6,9-10,18,445,622-630
+types.ts
+  s_fbd612aa4acf01::t_6e251d420071eb 2-3
+ui-resource-handler.ts
+  s_fbd612aa4acf01::t_1cf55e6ba79e9c 2
+ui-server.ts
+  s_fbd612aa4acf01::t_512be27414c6c6 9,367,369
+ui-session.ts
+  s_fbd612aa4acf01::t_d9fe59def75ef6 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "7e92cd2ccb89e3f37116237d375927aa7ffa1f31",
+  "prompts": {},
+  "sessions": {
+    "s_03e4de81b86dc9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "04959605-a97b-424e-ae02-6d765a5bf592",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    },
+    "s_fbd612aa4acf01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2304e50e-61a2-44a5-99ff-d2328df17477",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    }
+  }
+}
