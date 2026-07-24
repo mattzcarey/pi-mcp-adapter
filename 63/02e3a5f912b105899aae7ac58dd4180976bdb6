@@ -1,0 +1,19 @@
+__tests__/server-manager-http-auth.test.ts
+  s_404633d8355141::t_e2aadd4230c9ff 12-15,36,88-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "6302e3a5f912b105899aae7ac58dd4180976bdb6",
+  "prompts": {},
+  "sessions": {
+    "s_404633d8355141": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f93e8-ad28-797b-8636-a6538dbbb43a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    }
+  }
+}
