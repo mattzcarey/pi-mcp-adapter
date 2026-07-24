@@ -1,0 +1,29 @@
+conformance/driver.ts
+  s_404633d8355141::t_00df21d92021f8 1-269
+package-lock.json
+  s_90de8aa6df6bc1::t_514c445aed6afe 12,27-28,2968-2988,3074,3084-3264,4100-4106,4268-4277,4463,4557,4681,4697,5038,5095,5162,5168-5175,5860,5911,6241-6250,6258-6264,6500,6539-6554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "d56a95bda13fad9dfecff5b5afbe86623570b32c",
+  "prompts": {},
+  "sessions": {
+    "s_404633d8355141": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f93e8-ad28-797b-8636-a6538dbbb43a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    },
+    "s_90de8aa6df6bc1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f93e8-0720-7778-a066-738c64cde4bc",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Matt Carey <mcarey@cloudflare.com>"
+    }
+  }
+}
